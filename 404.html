@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comma Music Catalog</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://commamusic.com/catalog/">
+<script>
+// Old SourceAudio album numbers -> Comma album codes. Anything else opens the catalog's front page.
+var A={"12601544":"COMRT26270","12607259":"COMMA26269","12600336":"COMMA26268","12141200":"COMMA25260","12141199":"COMMA25261","11733536":"COMMA24256","11733533":"COMRT24258","11733506":"COMMA24259","11733534":"COMMA24255","11733507":"COMRT24257","11319017":"COMMA24249","11319016":"COMMA24252","11319013":"COMMA24250","11319015":"COMMA24251","11319014":"COMMA24253","11021544":"COMMA24245","11021545":"COMMA24246","11021542":"COMRT24244","10553828":"COMRT24240","9795985":"COMMA23136","9715379":"COMMA23162","9794834":"COMMA23124","9677977":"COMMA23146","9744558":"COMMA23156","9715368":"COMMA23130","9796009":"COMMA23106","9678031":"COMMA23153","9747743":"COMMA23168","9744570":"COMMA23145","9744590":"COMMA23194","9744573":"COMMA23105"};
+var m=location.pathname.match(/\/album\/(\d+)/),c=m&&A[m[1]];
+location.replace("https://commamusic.com/catalog/"+(c?"#/album/"+c:""));
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://commamusic.com/catalog/"></noscript>
+</head><body><p>The Comma catalog has moved. <a href="https://commamusic.com/catalog/">Continue to the catalog</a>.</p></body></html>
