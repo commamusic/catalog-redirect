@@ -1,0 +1,5 @@
+# Every old SourceAudio address here forwards to commamusic.com/catalog/, which downloads the whole song list.
+# Meta's crawlers were following them about 24,000 times a day (December 2026).
+User-agent: meta-externalagent
+User-agent: meta-webindexer
+Disallow: /
